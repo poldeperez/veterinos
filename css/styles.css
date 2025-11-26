@@ -18,6 +18,16 @@
     --secondary-dark: #1e3f73;
     
     /* Colores neutros */
+
+/* Dz node credit link styles */
+.dznode-credit {
+    font-weight: bold;
+    color: rgba(255,255,255,0.8);
+    transition: color 0.2s;
+}
+.dznode-credit:hover {
+    color: #fff;
+}
     --white: #ffffff;
     --light-gray: #f8f9fa;
     --gray: #6c757d;
