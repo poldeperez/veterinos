@@ -67,6 +67,8 @@
   "service_detail_5_feature_6": "Endoscopy and Minimally Invasive Surgery",
   "service_detail_5_feature_7": "Odontology",
   "service_detail_5_feature_8": "Physiotherapy",
+  "service_detail_5_feature_9": "Nutrition",
+  "service_detail_5_feature_10": "Ethology",
 
   "service_detail_6_title": "Internal Medicine",
   "service_detail_6_desc": "Diagnosis and treatment of complex diseases affecting the internal systems of animals.",
@@ -105,6 +107,8 @@
   "external_member_6_desc": "Specialist veterinarian in endoscopy and minimally invasive surgery.",
   "external_member_7_desc": "Specialist veterinarian in odontology.",
   "external_member_8_desc": "Veterinary technical assistant responsible for the Physiotherapy service.",
+  "external_member_9_desc": "Specialist veterinarian in equine, canine, and feline ethology.",
+  "external_member_10_desc": "Specialist veterinarian in nutrition.",
 
   "mission_vision": "Mission and Vision",
   "mission": "Mission",
@@ -126,10 +130,10 @@
   "facility_1_title": "Reception and Waiting Room",
   "facility_1_desc": "The reception area is equipped to serve our customers quickly and ensure the comfort of their pets. You'll also find displays of top-brand products for sale, including medicated food and accessories.",
 
-  "facility_2_title": "Consultation Rooms",
-  "facility_2_desc": "We have three fully equipped consultation areas for primary care and patient examinations. They include:",
-  "facility_2_feature_1": "Two rooms designed for dogs",
-  "facility_2_feature_2": "One room exclusively designed for feline patients",
+  "facility_2_title": "Dog Consultation Rooms",
+  "facility_2_desc": "We have two fully equipped consultation areas for dogs for primary care and patient examinations.",
+  "facility_2_feature_1": "",
+  "facility_2_feature_2": "",
 
   "facility_3_title": "Pre-operating and Operating Rooms",
   "facility_3_desc": "The surgical facilities consist of a pre-operating room, where the animals are prepared for the procedure, and a fully equipped operating room. We specialize in:",
@@ -147,7 +151,16 @@
   "facility_5_desc": "Our veterinary staff is highly qualified to perform imaging diagnostics. We have a room with all safety measures for performing X-rays and ultrasounds, as well as state-of-the-art machinery:",
   "facility_5_feature_1": "Sedecal X-ray machine",
   "facility_5_feature_2": "Fujifilm printer",
-  "facility_5_feature_3": "Zonare ultrasound",
+  "facility_5_feature_3": "Mindray ultrasound",
+
+  "facility_6_title": "Feline Consultation Room",
+  "facility_6_desc": "We have a fully equipped consultation area for feline patients",
+
+  "facility_7_title": "Hospitalization Room",
+  "facility_7_desc": "We have a fully equipped and conditioned hospitalization area for the admission of patients requiring continuous clinical monitoring and specialized care. Our veterinary and auxiliary team provides professional care 24 hours a day.",
+
+  "facility_8_title": "On-Call Room",
+  "facility_8_desc": "We have an on-call room available to handle veterinary emergencies outside our regular consultation hours. Our team is prepared to respond quickly to any emergency requiring immediate attention.",
 
   "technology_title": "Advanced Technology",
   "tech_1_title": "Digital Equipment",

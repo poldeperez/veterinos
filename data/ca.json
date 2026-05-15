@@ -67,6 +67,8 @@
   "service_detail_5_feature_6": "Endoscòpia i Cirurgia de mínima invasió",
   "service_detail_5_feature_7": "Odontologia",
   "service_detail_5_feature_8": "Fisioteràpia",
+  "service_detail_5_feature_9": "Nutrició",
+  "service_detail_5_feature_10": "Etologia",
 
   "service_detail_6_title": "Botiga",
   "service_detail_6_desc": "A la nostra botiga trobaràs un ampli ventall de productes d'alta qualitat. Oferim tot el necessari per al benestar de la teva mascota:",
@@ -107,6 +109,8 @@
   "external_member_6_desc": "Veterinari especialista en endoscòpia i cirurgia de mínima invasió.",
   "external_member_7_desc": "Veterinari especialista en odontologia.",
   "external_member_8_desc": "Auxiliar tècnic veterinari responsable del servei de Fisioterapia.",
+  "external_member_9_desc": "Veterinaria especialista en etologia equina, canina i felina.",
+  "external_member_10_desc": "Veterinaria especialista en nutrició.",
 
   "mission_vision": "Missió i Visió",
   "mission": "Missió",
@@ -128,10 +132,10 @@
   "facility_1_title": "Recepció i Sala d'Espera",
   "facility_1_desc": "La zona de recepció està acondicionada per atendre els nostres clients amb rapidesa i garantir el confort de les mascotes. Trobareu també expositors de productes a la venda de les millors marques, inclosos aliments medicalitzats i accessoris.",
 
-  "facility_2_title": "Sales de Consulta",
-  "facility_2_desc": "Comptem amb tres àrees de consulta totalment equipades per a l'atenció primària i l'exploració dels pacients. Compte amb:",
-  "facility_2_feature_1": "Dues consultes dissenyades per a gossos",
-  "facility_2_feature_2": "Una consulta exclusivament dissenyada per als pacients felins",
+  "facility_2_title": "Sales de Consulta de gossos",
+  "facility_2_desc": "Comptem amb dues àrees de consulta per a gossos totalment equipades per a l'atenció primària i l'exploració dels pacients.",
+  "facility_2_feature_1": "",
+  "facility_2_feature_2": "",
 
   "facility_3_title": "Prequiròfan i Quiròfan",
   "facility_3_desc": "Les instal·lacions per a cirurgia consisteixen en una sala de prequiròfan, on es prepara els animals per a la intervenció, i un quiròfan totalment equipat. Som especialistes en:",
@@ -149,7 +153,16 @@
   "facility_5_desc": "El nostre personal veterinari està altament qualificat per a la realització de diagnòstics per imatge. Disposem d'una sala amb totes les mesures de seguretat per a la realització de radiografies i ecografies, així com maquinària d'última generació:",
   "facility_5_feature_1": "Máquina de rajos X Sedecal",
   "facility_5_feature_2": "Impresora Fujifilm",
-  "facility_5_feature_3": "Ecògraf Zonare",
+  "facility_5_feature_3": "Ecògraf Mindray",
+
+  "facility_6_title": "Sala de Consulta de felins",
+  "facility_6_desc": "Comptem amb una àrea de consulta totalment equipada per als pacients felins",
+
+  "facility_7_title": "Sala d'hospitalització",
+  "facility_7_desc": "Disposem d'una àrea d'hospitalització completament equipada i acondicionada per a l'ingreu de pacients que requereixen un seguiment clínic continu i cuidats especialitzats. El nostre equip veterinari i auxiliar ofereix atenció professional les 24 hores del dia.",
+
+  "facility_8_title": "Sala de guardies",
+  "facility_8_desc": "Comptem amb una sala de guardies disponible per atendre urgències i emergències veterinàries fora del nostre horari de consulta habitual. El nostre equip està preparat per respondre ràpidament a qualsevol situació d'urgència que requereixi atenció immediata.",
 
   "technology_title": "Tecnologia Avançada",
   "tech_1_title": "Equips Digitals",

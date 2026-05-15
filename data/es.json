@@ -67,6 +67,8 @@
   "service_detail_5_feature_6": "Endoscopia y Cirugía de mínima invasión",
   "service_detail_5_feature_7": "Odontología",
   "service_detail_5_feature_8": "Fisioterapia",
+  "service_detail_5_feature_9": "Nutrición",
+  "service_detail_5_feature_10": "Etología",
 
   "service_detail_6_title": "Tienda",
   "service_detail_6_desc": "En nuestra tienda encontrarás un amplio abanico de productos de alta calidad. Ofrecemos todo lo necesario para el bienestar de tu mascota:",
@@ -107,6 +109,8 @@
   "external_member_6_desc": "Veterinario especialista en endoscopia y cirugía de mínima invasión.",
   "external_member_7_desc": "Veterinario especialista en odontología.",
   "external_member_8_desc": "Auxiliar técnico veterinario responsable del servicio de Fisioterapia.",
+  "external_member_9_desc": "Veterinaria especialista en etología equina, canina y felina.",
+  "external_member_10_desc": "Veterinaria especialista en nutrición.",
 
   "mission_vision": "Misión y Visión",
   "mission": "Misión",
@@ -128,10 +132,10 @@
   "facility_1_title": "Recepción y Sala de Espera",
   "facility_1_desc": "La zona de recepción está acondicionada para atender nuestros clientes con rapidez y garantizar el confort de las mascotas. Encontraréis también expositores de productos a la venta de las mejores marcas, incluidos alimentos medicalizados y accesorios.",
 
-  "facility_2_title": "Consultas",
-  "facility_2_desc": "Contamos con tres áreas de consulta totalmente equipadas para la atención primaria y exploración de los pacientes. Cuenta con:",
-  "facility_2_feature_1": "Dos consultas diseñadas para perros",
-  "facility_2_feature_2": "Una consulta exclusivamente diseñada para los pacientes felinos",
+  "facility_2_title": "Salas de Consulta de perros",
+  "facility_2_desc": "Contamos con dos áreas de consulta para perros totalmente equipadas para la atención primaria y exploración de los pacientes.",
+  "facility_2_feature_1": "",
+  "facility_2_feature_2": "",
 
   "facility_3_title": "Prequirófano y quirófano",
   "facility_3_desc": "Las instalaciones para cirugía consisten en una sala de prequirófano, donde se prepara a los animales para la intervención, y un quirófano totalmente equipado. Somos especialistas en:",
@@ -149,7 +153,16 @@
   "facility_5_desc": "Nuestro personal veterinario está altamente cualificado para la realización de diagnósticos por imagen. Disponemos de una sala con todas las medidas de seguridad para la realización de radiografías y ecografías, así como maquinaria de última generación:",
   "facility_5_feature_1": "Máquina de rayos X Sedecal",
   "facility_5_feature_2": "Impresora Fujifilm",
-  "facility_5_feature_3": "Ecógrafo Zonare",
+  "facility_5_feature_3": "Ecógrafo Mindray",
+
+  "facility_6_title": "Sala de Consulta de felinos",
+  "facility_6_desc": "Contamos con una área de consulta totalmente equipada para los pacientes felinos",
+
+  "facility_7_title": "Sala de hospitalización",
+  "facility_7_desc": "Disponemos de una área de hospitalización completamente equipada y acondicionada para el ingreso de pacientes que requieren un seguimiento clínico continuo y cuidados especializados. Nuestro equipo veterinario y auxiliar ofrece atención profesional las 24 horas del día.",
+
+  "facility_8_title": "Sala de guardias",
+  "facility_8_desc": "Contamos con una sala de guardias disponible para atender urgencias y emergencias veterinarias fuera de nuestro horario de consulta habitual. Nuestro equipo está preparado para responder rápidamente a cualquier situación de urgencia que requiera atención inmediata.",
 
   "tour_cta_title": "¿Te gustaría conocer nuestras instalaciones?",
   "tour_cta_subtitle": "Ven a visitarnos y descubre por qué somos la mejor opción para el cuidado de tu mascota",
